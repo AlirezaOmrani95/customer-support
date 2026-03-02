@@ -1,0 +1,10 @@
+{"customer_id":"cus_100001","email":"olivia.martin@example.com","name":"Olivia Martin","created_at":"2025-01-15T10:23:54Z","status":"active","default_currency":"USD","country":"US"}
+{"customer_id":"cus_100002","email":"liam.johnson@example.com","name":"Liam Johnson","created_at":"2025-01-18T14:11:02Z","status":"active","default_currency":"GBP","country":"GB"}
+{"customer_id":"cus_100003","email":"emma.wilson@example.com","name":"Emma Wilson","created_at":"2025-01-22T09:45:33Z","status":"inactive","default_currency":"EUR","country":"DE"}
+{"customer_id":"cus_100004","email":"noah.brown@example.com","name":"Noah Brown","created_at":"2025-01-25T16:05:47Z","status":"active","default_currency":"CAD","country":"CA"}
+{"customer_id":"cus_100005","email":"ava.taylor@example.com","name":"Ava Taylor","created_at":"2025-01-28T08:19:21Z","status":"suspended","default_currency":"AUD","country":"AU"}
+{"customer_id":"cus_100006","email":"william.anderson@example.com","name":"William Anderson","created_at":"2025-02-01T12:34:56Z","status":"active","default_currency":"USD","country":"US"}
+{"customer_id":"cus_100007","email":"sophia.thomas@example.com","name":"Sophia Thomas","created_at":"2025-02-05T11:02:18Z","status":"inactive","default_currency":"EUR","country":"FR"}
+{"customer_id":"cus_100008","email":"james.jackson@example.com","name":"James Jackson","created_at":"2025-02-09T15:27:39Z","status":"active","default_currency":"JPY","country":"JP"}
+{"customer_id":"cus_100009","email":"isabella.white@example.com","name":"Isabella White","created_at":"2025-02-12T07:58:44Z","status":"active","default_currency":"USD","country":"US"}
+{"customer_id":"cus_100010","email":"benjamin.harris@example.com","name":"Benjamin Harris","created_at":"2025-02-15T18:42:10Z","status":"inactive","default_currency":"INR","country":"IN"}
