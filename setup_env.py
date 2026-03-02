@@ -33,7 +33,8 @@ def setup_langsmith():
         None
     """
     os.environ["LANGSMITH_TRACING"] = "true"
-    # os.environ["LANGSMITH_ENDPOINT"] = "https://api.smith.langchain.com"
+    os.environ["LANGSMITH_API_KEY"] = ""  # Set your LangSmith API key here
+
     os.environ["LANGSMITH_PROJECT"] = "Customer Support Chatbot"
 
 
